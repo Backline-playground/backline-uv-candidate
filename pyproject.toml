@@ -1,0 +1,19 @@
+[project]
+name = "bkln-candidate"
+version = "0.1.0"
+description = "Sample project using backline-simple-logger"
+requires-python = ">=3.12"
+dependencies = [
+    "backline-simple-logger",
+    "urllib3==1.26.5",
+]
+
+[[tool.uv.index]]
+name = "jfrog"
+url = "https://backlineai.jfrog.io/artifactory/api/pypi/backline-playground-pypi-virtual/simple"
+authenticate = "always"
+
+[dependency-groups]
+dev = [
+    "pip-audit>=2.10.0",
+]
